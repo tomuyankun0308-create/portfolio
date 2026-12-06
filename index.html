@@ -1,0 +1,572 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Portfolio | Web制作・業務自動化</title>
+<meta name="description" content="LP・ホームページ制作、業務自動化、小規模Webアプリ。契約前・初期段階で動くプレビューをお見せします。日英対応。 / Websites, workflow automation and small web apps. See a working preview before you sign. Bilingual JP/EN.">
+<meta name="theme-color" content="#1F315A">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<!-- 公開後に [PORTFOLIO_URL] を本番URLに置き換える（README.md 参照） -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Portfolio | Web制作・業務自動化 / Web &amp; Automation">
+<meta property="og:description" content="契約前・初期段階で動くプレビューをお見せします。Web制作・業務自動化・日英対応。">
+<meta property="og:url" content="[PORTFOLIO_URL]/">
+<meta property="og:image" content="[PORTFOLIO_URL]/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Outfit:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#1F315A; --ink:#0a1b33; --mid:#2b4a7f; --mid2:#3d5a99; --soft:#6b87b8;
+  --sub:#475569; --sub2:#64748b; --line:#e2e8f0; --page:#f9fafb; --tint:#eef3fa;
+  --r:20px; --wrap:1120px;
+  --display:"Outfit","Noto Sans JP","Hiragino Sans",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--page);color:var(--ink);font-family:"Inter","Noto Sans JP","Hiragino Sans",system-ui,sans-serif;font-size:16px;line-height:1.75;font-feature-settings:"palt" 1}
+img{max-width:100%;display:block}
+a{color:var(--mid)}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 16px}
+@media (min-width:760px){.wrap{padding:0 32px}}
+[id]{scroll-margin-top:76px}
+/* show only the active language */
+html[lang="ja"] [lang="en"]:not(html), html[lang="en"] [lang="ja"]:not(html){display:none !important}
+/* line breaks at word boundaries (JP) */
+h1,h2,h3,.bk{word-break:keep-all;overflow-wrap:anywhere}
+@supports (word-break:auto-phrase){h1 [lang="ja"],h2 [lang="ja"],h3 [lang="ja"],.bk[lang="ja"],.bk [lang="ja"]{word-break:auto-phrase}}
+
+/* the whole page sits on one large white card (desktop) */
+.page{background:#fff}
+@media (min-width:1024px){.page{max-width:1400px;margin:24px auto;border:1px solid var(--line);border-radius:48px;box-shadow:0 30px 80px -40px rgba(31,49,90,.35);overflow:clip}}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--line)}
+.hd{display:flex;align-items:center;justify-content:space-between;gap:12px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--ink);text-decoration:none;white-space:nowrap}
+.brand img{width:32px;height:32px}
+.brand b{font:700 16px/1.2 var(--display);display:block}
+nav.links{display:none;gap:26px}
+nav.links a{color:var(--ink);text-decoration:none;font-weight:600;font-size:15px}
+nav.links a:hover{color:var(--mid2)}
+@media (min-width:900px){nav.links{display:flex}}
+.lang{display:inline-flex;border:1.5px solid var(--navy);border-radius:999px;overflow:hidden;flex:none}
+.lang button{all:unset;cursor:pointer;font:700 14px/1 "Inter",sans-serif;padding:0 14px;min-width:44px;height:40px;display:inline-flex;align-items:center;justify-content:center;color:var(--navy)}
+.lang button[aria-pressed="true"]{background:var(--navy);color:#fff}
+.lang button:focus-visible{outline:3px solid var(--soft);outline-offset:-3px}
+@media (max-width:420px){.brand{gap:8px}.brand img{width:26px;height:26px}.brand b{font-size:14px}.lang button{padding:0 11px;min-width:40px;font-size:13px}}
+
+/* hero: full height on any phone (svh), directional gradient */
+.hero{position:relative;display:flex;align-items:center;min-height:calc(100vh - 64px);min-height:calc(100svh - 64px);padding:48px 0;
+  background:linear-gradient(105deg,#ffffff 0%,rgba(255,255,255,.85) 34%,rgba(230,238,248,.9) 58%,#d2e1f1 80%,#c4d5e9 100%)}
+.hero-in{display:grid;gap:40px;align-items:center;width:100%}
+@media (min-width:960px){.hero-in{grid-template-columns:1.25fr .9fr}}
+.eyebrow{display:inline-block;font-weight:700;font-size:13px;letter-spacing:.06em;color:var(--navy);background:#fff;border:1px solid #c9d6ea;padding:6px 12px;border-radius:999px}
+h1{font-family:var(--display);font-size:clamp(32px,6.6vw,60px);line-height:1.2;margin:18px 0 18px;font-weight:700;letter-spacing:-.01em;color:var(--ink)}
+h1 [lang="ja"]{font-weight:900}
+h1 em{font-style:normal;color:var(--mid2)}
+.lead{font-size:clamp(16px,2.2vw,18px);color:var(--sub);max-width:36em;margin:0 0 28px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 26px;border-radius:999px;font-weight:700;text-decoration:none;font-size:16px;border:2px solid var(--navy);transition:transform .15s}
+.btn.primary{background:var(--navy);color:#fff}
+.btn.ghost{background:#fff;color:var(--navy)}
+.btn:hover{transform:translateY(-1px)}
+.btn:focus-visible,.wlink:focus-visible{outline:3px solid var(--soft);outline-offset:3px}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin-top:36px}
+.stat{background:#fff;padding:16px}
+.stat b{display:block;font:700 clamp(22px,4.4vw,28px)/1.25 var(--display);color:var(--navy)}
+.stat b{white-space:nowrap}
+.stat > span{display:block;font-size:14px;color:var(--sub);word-break:keep-all;overflow-wrap:anywhere}
+@supports (word-break:auto-phrase){.stat > span [lang="ja"]{word-break:auto-phrase}}
+@media (min-width:960px){.stat b{font-size:22px}}
+/* hero visual: what a preview looks like */
+.pv{display:none;background:#fff;border:1px solid #c9d6ea;border-radius:var(--r);box-shadow:0 24px 60px -30px rgba(31,49,90,.45);overflow:hidden}
+@media (min-width:960px){.pv{display:block}}
+.pv-bar{display:flex;align-items:center;gap:6px;padding:12px 14px;background:var(--tint);border-bottom:1px solid #d7e1f0}
+.pv-bar i{width:10px;height:10px;border-radius:50%;background:#b8c6dd}
+.pv-bar span{margin-left:8px;font-size:13px;color:var(--sub);background:#fff;border-radius:8px;padding:2px 10px}
+.pv-body{padding:22px 22px 24px}
+.pv-body b{font-family:var(--display);font-size:18px;color:var(--ink)}
+.pv-body ul{list-style:none;margin:12px 0 16px;padding:0;display:grid;gap:8px}
+.pv-body li{display:flex;gap:10px;align-items:center;font-size:15px;padding:10px 12px;border:1px solid var(--line);border-radius:12px}
+.pv-body li::before{content:"";flex:none;width:18px;height:18px;border-radius:50%;background:var(--navy) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 18 18'%3E%3Cpath d='M5 9.5l2.6 2.5L13 6.5' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/18px no-repeat}
+.pv-ok{font-size:14px;font-weight:600;color:var(--navy);background:var(--tint);border-radius:12px;padding:10px 12px}
+
+/* sections */
+section.sec{padding:72px 0;border-top:1px solid var(--line)}
+@media (min-width:760px){section.sec{padding:104px 0}}
+.sh{margin-bottom:32px}
+.sh p{margin:0;color:var(--mid2);font:600 14px/1.4 var(--display);letter-spacing:.14em}
+h2{font-family:var(--display);font-size:clamp(26px,4.4vw,38px);line-height:1.3;margin:6px 0 0;font-weight:700;color:var(--ink)}
+h2 [lang="ja"]{font-weight:900}
+h3{font-size:clamp(20px,2.8vw,24px);line-height:1.45;margin:0 0 10px;color:var(--ink)}
+
+/* works */
+.work{display:grid;gap:24px;padding:32px 0;border-bottom:1px solid var(--line)}
+.work:first-of-type{padding-top:0}
+@media (min-width:900px){.work{grid-template-columns:1fr 1.05fr;gap:48px;align-items:center}.work.flip > .vis{order:-1}}
+.num{font:600 14px/1 var(--display);color:var(--mid2);letter-spacing:.14em;margin-bottom:10px}
+.tag{display:inline-block;font-size:13px;font-weight:700;color:var(--navy);background:var(--tint);border-radius:999px;padding:3px 11px;margin:0 6px 8px 0}
+.work p{margin:6px 0 0}
+.work ul{margin:12px 0 0;padding-left:1.2em}
+.work li{margin:4px 0}
+.wlink{display:inline-flex;align-items:center;min-height:44px;margin-top:12px;font-weight:700;color:var(--navy)}
+.cap{font-size:13px;color:var(--sub2);margin:10px 2px 0}
+.vis{min-width:0}
+
+/* mock: check-in (dummy data) */
+.m-ci{display:grid;grid-template-columns:42% 1fr;gap:12px;align-items:end;padding:20px 14px;border-radius:var(--r);background:linear-gradient(135deg,#e6eef8,#c4d5e9)}
+@media (min-width:560px){.m-ci{padding:28px 24px;gap:18px}}
+.phone{background:#fff;border:6px solid var(--ink);border-radius:26px;padding:14px 10px 16px;box-shadow:0 16px 40px -20px rgba(10,27,51,.6)}
+.ph-top{font:700 12px/1.2 var(--display);letter-spacing:.08em;color:var(--navy);text-align:center}
+.ph-steps{display:flex;gap:4px;margin:10px 0}
+.ph-steps i{flex:1;height:4px;border-radius:2px;background:#d7e1f0}
+.ph-steps i.on{background:var(--navy)}
+.ph-h{font-weight:700;font-size:13px;margin:0 0 6px;color:var(--ink)}
+.ph-dl{margin:0;display:grid;gap:2px}
+.ph-dl dt{font-size:12px;color:var(--sub2);line-height:1.3}
+.ph-dl dd{margin:0 0 6px;font:600 13px/1.3 "Inter",sans-serif;color:var(--ink);word-break:break-all}
+.ph-btn{margin-top:6px;background:var(--navy);color:#fff;border-radius:999px;text-align:center;font-size:12px;font-weight:700;padding:8px 4px;line-height:1.3}
+.admin{background:#fff;border-radius:14px;padding:12px;box-shadow:0 16px 40px -24px rgba(10,27,51,.5);min-width:0}
+.ad-bar{display:flex;justify-content:space-between;gap:6px;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:8px;margin-bottom:6px}
+.ad-bar b{font-size:13px;color:var(--ink);line-height:1.3}
+.ad-bar span{font-size:12px;color:var(--sub2)}
+.admin table{width:100%;border-collapse:collapse;font-size:12px;line-height:1.3}
+.admin td{padding:7px 2px;border-bottom:1px solid #eef2f7;color:var(--ink)}
+.admin td:first-child{color:var(--sub2);font-family:"Inter",sans-serif}
+.admin td:nth-child(2){font-family:"Inter",sans-serif;font-weight:600}
+.st{display:inline-block;border-radius:999px;padding:1px 8px;font-weight:700;font-size:12px}
+.st.ok{background:#e3f1e8;color:#1d6b3a}
+.st.wait{background:#fdf1dc;color:#8a5300}
+.ad-sum{display:flex;gap:6px;margin-top:10px}
+.ad-sum div{flex:1;background:var(--tint);border-radius:10px;padding:6px 8px;font-size:12px;color:var(--sub);line-height:1.3}
+.ad-sum b{display:block;font:700 18px/1.2 var(--display);color:var(--navy)}
+
+/* mock: corporate site with building photo + directional white overlay */
+.m-re{border-radius:var(--r);overflow:hidden;border:1px solid var(--line);box-shadow:0 24px 60px -36px rgba(31,49,90,.55);background:#fff}
+.m-bar{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 14px;border-bottom:1px solid var(--line)}
+.m-bar b{font:700 13px/1.2 var(--display);letter-spacing:.08em;color:var(--navy)}
+.m-bar span{font-size:12px;color:var(--sub);white-space:nowrap}
+@media (max-width:559px){.m-bar > span{display:none}}
+.m-hero{position:relative;aspect-ratio:16/10;background:url("assets/work-realestate-building.jpg") 30% 40%/cover no-repeat}
+.m-hero::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(255,255,255,.85),rgba(255,255,255,.55) 55%,rgba(255,255,255,.3))}
+.m-hero > div{position:relative;height:100%;display:flex;flex-direction:column;justify-content:center;padding:0 7%}
+.m-hero small{font:600 12px/1.2 var(--display);letter-spacing:.14em;color:var(--mid2)}
+.m-hero strong{display:block;font-family:var(--display);font-weight:700;font-size:clamp(18px,3.4vw,30px);line-height:1.35;color:var(--ink);margin:8px 0 14px;word-break:keep-all;overflow-wrap:anywhere}
+.m-hero strong[lang="ja"]{font-weight:900}
+.m-hero i{font-style:normal;align-self:flex-start;background:var(--navy);color:#fff;border-radius:999px;padding:6px 16px;font-size:12px;font-weight:700}
+
+/* mock: salon LP (black, cream, purple) */
+.m-sws{display:grid;grid-template-columns:1fr 1fr;border-radius:var(--r);overflow:hidden;background:#000;aspect-ratio:16/10;box-shadow:0 24px 60px -36px rgba(0,0,0,.6)}
+.m-sws .txt{display:flex;flex-direction:column;justify-content:flex-end;padding:8% 9%;background:linear-gradient(160deg,#422b57 0%,#4a3755 30%,#191526 78%,#000 100%);color:#E1E0CC}
+.m-sws .txt small{font:600 12px/1.3 var(--display);letter-spacing:.14em;color:#DEDBC8}
+.m-sws .txt strong{font:italic 400 clamp(20px,3.6vw,34px)/1.15 Georgia,"Times New Roman",serif;margin:10px 0 12px}
+.m-sws .txt span{font-size:13px;color:#DEDBC8}
+.m-sws .ph{background:url("assets/work-salon-interior.jpg") center 60%/cover no-repeat}
+
+/* small works */
+.minis{display:grid;gap:16px;margin-top:40px}
+@media (min-width:760px){.minis{grid-template-columns:1fr 1fr}}
+.box{border:1px solid var(--line);border-radius:var(--r);padding:24px 22px;background:#fff}
+.box h3{font-size:18px}
+.box p{margin:0;color:var(--sub)}
+
+/* pricing: 3 web tiers (center raised) + standalone automation card */
+.tiers{display:grid;gap:18px}
+.tier{border:1px solid var(--line);border-radius:28px;padding:28px 24px;background:#fff}
+.tier.main{background:var(--navy);color:#fff;border-color:var(--navy);box-shadow:0 30px 60px -30px rgba(31,49,90,.7)}
+@media (min-width:900px){
+  .tiers{grid-template-columns:repeat(3,1fr);gap:22px;padding:16px 0}
+  .tier.main{margin:-16px 0;padding:44px 24px;box-shadow:0 40px 80px -30px rgba(31,49,90,.85)}
+}
+.tier:not(.main) .lv em{background:var(--tint)}
+.auto{margin-top:22px;display:grid;gap:8px}
+.tier.auto .lv{justify-content:flex-start}
+.tier.auto h3{margin:10px 0 6px}
+.auto p{margin:0;font-size:15px;color:var(--sub);text-wrap:pretty;word-break:auto-phrase}
+.auto .price{white-space:nowrap}
+@media (min-width:760px){.auto{grid-template-columns:1fr auto;align-items:center;column-gap:40px;padding:28px 32px}.auto .price{margin:0;text-align:right}}
+.tier .lv{display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:24px;font:600 14px/1.3 var(--display);letter-spacing:.1em;color:var(--mid2)}
+.tier.main .lv{color:#c9d6ea}
+.tier .lv em{font-style:normal;font-size:12px;letter-spacing:0;background:#fff;color:var(--navy);border-radius:999px;padding:3px 10px;font-weight:700}
+.tier h3{margin:10px 0 2px}
+.tier.main h3{color:#fff}
+.item{padding:14px 0;border-top:1px solid var(--line)}
+.tier.main .item{border-color:rgba(255,255,255,.2)}
+.item:first-of-type{border-top:0}
+.item b{display:block;font-size:16px}
+.price{font:700 clamp(26px,3.6vw,32px)/1.2 var(--display);margin:4px 0}
+.price small{font-size:14px;font-weight:600;font-family:"Noto Sans JP",sans-serif}
+.item p{margin:4px 0 0;font-size:15px;color:var(--sub)}
+.tier.main .item p{color:#d6deeb}
+.note{color:var(--sub);font-size:14px;margin-top:22px}
+.note + .note{margin-top:6px}
+
+/* process + about */
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+@media (min-width:760px){.steps{grid-template-columns:repeat(4,1fr)}}
+.steps li{background:var(--tint);border-radius:var(--r);padding:22px 20px}
+.steps .n{font:600 13px/1 var(--display);color:var(--mid2);letter-spacing:.14em}
+.steps b{display:block;font-size:18px;margin:10px 0 6px;line-height:1.45}
+.steps span{color:var(--sub);font-size:15px}
+.steps li.key{background:var(--navy);color:#fff}
+.steps li.key span{color:#d6deeb}
+.steps li.key .n{color:#c9d6ea}
+.two{display:grid;gap:16px;margin-top:28px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.chips span{background:var(--tint);border-radius:8px;padding:4px 10px;font-size:14px;font-weight:600;color:var(--navy)}
+
+/* contact */
+.contact{background:linear-gradient(120deg,var(--navy),var(--ink));color:#fff;border-radius:32px;padding:48px 22px;text-align:center}
+.contact h2{color:#fff}
+.contact p{color:#d6deeb;margin:14px auto 26px;max-width:36em}
+.ch{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.ch a{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:999px;background:#fff;color:var(--navy);font-weight:700;text-decoration:none}
+.ch a[aria-disabled="true"]{opacity:.55;pointer-events:none}
+.ch a:focus-visible{outline:3px solid #c9d6ea;outline-offset:3px}
+footer{padding:28px 0 40px;color:var(--sub);font-size:14px;text-align:center}
+
+/* reveal on scroll (only when motion is allowed and JS runs) */
+.rv-on .rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.rv-on .rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv-on .rv{opacity:1;transform:none;transition:none}.btn{transition:none}}
+</style>
+</head>
+<body>
+<div class="page">
+
+<header>
+  <div class="wrap hd">
+    <a class="brand" href="#top"><img src="assets/favicon.svg" alt="" width="32" height="32"><b><span lang="ja">Web制作・業務自動化</span><span lang="en">Web &amp; Automation</span></b></a>
+    <nav class="links" aria-label="Main">
+      <a href="#works"><span lang="ja">実績</span><span lang="en">Work</span></a>
+      <a href="#pricing"><span lang="ja">料金</span><span lang="en">Pricing</span></a>
+      <a href="#process"><span lang="ja">進め方</span><span lang="en">Process</span></a>
+      <a href="#contact"><span lang="ja">相談する</span><span lang="en">Contact</span></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-set-lang="ja" aria-pressed="true">JP</button>
+      <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <!-- 1. Hero -->
+  <div class="hero">
+    <div class="wrap hero-in">
+      <div>
+        <span class="eyebrow"><span lang="ja">Web制作 × 業務自動化 × 日英対応</span><span lang="en">Web · Automation · Bilingual JP/EN</span></span>
+        <h1>
+          <span lang="ja">契約の前に、<br><em>動くもの</em>を<wbr>お見せします。</span>
+          <span lang="en">See it <em>working</em><br>before you sign.</span>
+        </h1>
+        <p class="lead">
+          <span lang="ja">LP・ホームページ制作から、手作業を減らす業務自動化、小規模なWebアプリまで。契約前・初期段階で実際に触れるプレビューをお出しするので、「思っていたのと違う」を作り込む前に防げます。</span>
+          <span lang="en">Landing pages, business websites, workflow automation and small web apps. You get a clickable preview before signing or at the very start, so we catch mismatches before the real build begins.</span>
+        </p>
+        <div class="cta">
+          <a class="btn primary" href="#works"><span lang="ja">実績を見る</span><span lang="en">See my work</span></a>
+          <a class="btn ghost" href="#contact"><span lang="ja">相談する（無料）</span><span lang="en">Get a free quote</span></a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b><span lang="ja">契約前</span><span lang="en">Pre-contract</span></b><span><span lang="ja">動くプレビューを提示</span><span lang="en">working preview shown</span></span></div>
+          <div class="stat"><b>JP / EN</b><span><span lang="ja">日英のUI・文章に対応</span><span lang="en">bilingual UI and copy</span></span></div>
+        </div>
+      </div>
+      <div class="pv" aria-hidden="true">
+        <div class="pv-bar"><i></i><i></i><i></i><span>preview.example</span></div>
+        <div class="pv-body">
+          <b><span lang="ja">プレビューで確かめること</span><span lang="en">What you check in the preview</span></b>
+          <ul>
+            <li><span lang="ja">スマホでの見え方</span><span lang="en">How it looks on a phone</span></li>
+            <li><span lang="ja">予約・問い合わせの流れ</span><span lang="en">Booking and contact flow</span></li>
+            <li><span lang="ja">日本語・英語の切り替え</span><span lang="en">Japanese / English switch</span></li>
+            <li><span lang="ja">実際のデータでの動き</span><span lang="en">Behaviour with real data</span></li>
+          </ul>
+          <div class="pv-ok"><span lang="ja">直したい点を決めてから、本制作へ</span><span lang="en">Agree on changes, then build</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Works -->
+  <section class="sec" id="works">
+    <div class="wrap">
+      <div class="sh"><p>WORKS</p><h2><span lang="ja">実績</span><span lang="en">Selected work</span></h2></div>
+
+      <!-- Work 1: self check-in (UI mock with dummy data) -->
+      <article class="work rv">
+        <div>
+          <div class="num">01</div>
+          <h3><span lang="ja">宿泊施設向け 無人チェックイン<wbr>Webアプリ</span><span lang="en">Self check-in web app for a lodging property</span></h3>
+          <div>
+            <span class="tag"><span lang="ja">都内宿泊施設（サンプル）</span><span lang="en">Tokyo lodging (sample)</span></span>
+            <span class="tag"><span lang="ja">業務アプリ</span><span lang="en">Business app</span></span>
+            <span class="tag">JP / EN</span>
+          </div>
+          <p>
+            <span lang="ja">フロント不在の時間帯でも、ゲストが自分でチェックインを済ませられる仕組みを一から開発。月額制の既製サービスに頼らず、施設の運用に合わせて作り込みました。</span>
+            <span lang="en">Built from scratch so guests can check themselves in when the front desk is unstaffed, tailored to the property's operations instead of paying for an off-the-shelf subscription.</span>
+          </p>
+          <ul>
+            <li><span lang="ja">QRコードで受付開始</span><span lang="en">QR-code entry point</span></li>
+            <li><span lang="ja">予約の検索・照合</span><span lang="en">Reservation lookup and matching</span></li>
+            <li><span lang="ja">身分証の登録（宿泊者名簿）</span><span lang="en">ID registration for the guest register</span></li>
+            <li><span lang="ja">予約システムとのCSV連携</span><span lang="en">CSV integration with the booking system</span></li>
+            <li><span lang="ja">日本語・英語の画面切替</span><span lang="en">Japanese / English UI</span></li>
+            <li><span lang="ja">月額固定費 約3.5万円の削減（試算）</span><span lang="en">About ¥35,000/month in fixed costs saved (estimate)</span></li>
+          </ul>
+        </div>
+        <div class="vis">
+          <div class="m-ci" role="img" aria-label="Check-in screen and admin screen, shown with dummy data">
+            <div class="phone">
+              <div class="ph-top">SAMPLE STAY</div>
+              <div class="ph-steps"><i class="on"></i><i class="on"></i><i></i></div>
+              <p class="ph-h"><span lang="ja">予約の確認</span><span lang="en">Confirm booking</span></p>
+              <dl class="ph-dl">
+                <dt><span lang="ja">予約番号</span><span lang="en">Booking no.</span></dt><dd>R-0000-1234</dd>
+                <dt><span lang="ja">お名前</span><span lang="en">Name</span></dt><dd>YAMADA TARO</dd>
+                <dt><span lang="ja">人数・泊数</span><span lang="en">Guests</span></dt><dd><span lang="ja">2名・1泊</span><span lang="en">2 · 1 night</span></dd>
+              </dl>
+              <div class="ph-btn"><span lang="ja">身分証を撮影</span><span lang="en">Scan ID</span></div>
+            </div>
+            <div class="admin">
+              <div class="ad-bar"><b><span lang="ja">本日の到着</span><span lang="en">Arrivals today</span></b><span>12/06</span></div>
+              <table>
+                <tr><td>15:10</td><td>SATO K.</td><td><span class="st ok"><span lang="ja">済</span><span lang="en">Done</span></span></td></tr>
+                <tr><td>15:42</td><td>LEE M.</td><td><span class="st ok"><span lang="ja">済</span><span lang="en">Done</span></span></td></tr>
+                <tr><td>16:05</td><td>GARCIA A.</td><td><span class="st wait"><span lang="ja">未</span><span lang="en">Due</span></span></td></tr>
+                <tr><td>18:30</td><td>TANAKA Y.</td><td><span class="st wait"><span lang="ja">未</span><span lang="en">Due</span></span></td></tr>
+              </table>
+              <div class="ad-sum">
+                <div><b>4</b><span lang="ja">到着予定</span><span lang="en">expected</span></div>
+                <div><b>2</b><span lang="ja">受付済み</span><span lang="en">checked in</span></div>
+              </div>
+            </div>
+          </div>
+          <p class="cap"><span lang="ja">※画面はダミーデータで再現したイメージです。施設名・予約情報は載せていません。</span><span lang="en">Screens recreated with dummy data. No real property or guest data shown.</span></p>
+        </div>
+      </article>
+
+      <!-- Work 2: corporate site (anonymous, no URL) -->
+      <article class="work flip rv">
+        <div>
+          <div class="num">02</div>
+          <h3><span lang="ja">不動産会社の<wbr>コーポレートサイト制作</span><span lang="en">Corporate website for a real-estate company</span></h3>
+          <div>
+            <span class="tag"><span lang="ja">都内不動産会社（サンプル）</span><span lang="en">Tokyo real estate (sample)</span></span>
+            <span class="tag"><span lang="ja">Web制作</span><span lang="en">Web design</span></span>
+            <span class="tag"><span lang="ja">本番公開まで</span><span lang="en">Shipped to production</span></span>
+          </div>
+          <p>
+            <span lang="ja">紺を基調に信頼感を設計し、事業内容から問い合わせまでを5つのセクションに絞って完結させました。同時期に宿泊施設の集客LPも並行して制作し、どちらも独自ドメインで本番公開しています。</span>
+            <span lang="en">A navy-based design built for trust, with everything from services to the contact form in five focused sections. A hotel landing page was built in parallel; both went live on custom domains.</span>
+          </p>
+          <ul>
+            <li><span lang="ja">スマホ最適化（下部の固定ナビと本文が重ならない設計）</span><span lang="en">Mobile-first, with a bottom nav that never covers content</span></li>
+            <li><span lang="ja">見出しの改行を言葉の切れ目に合わせる</span><span lang="en">Headings that break at natural word boundaries</span></li>
+            <li><span lang="ja">問い合わせフォーム（全項目にラベル・自動通知）</span><span lang="en">Accessible contact form with auto notifications</span></li>
+            <li><span lang="ja">GA4・Search Console・OGP・favicon の設定</span><span lang="en">GA4, Search Console, OGP and favicon set up</span></li>
+          </ul>
+          <p data-work-link="work2" hidden><a class="wlink" target="_blank" rel="noopener"><span lang="ja">公開中のサイトを見る →</span><span lang="en">View the live site →</span></a></p>
+        </div>
+        <div class="vis">
+          <div class="m-re" role="img" aria-label="Corporate site hero: building photo with a white gradient overlay">
+            <div class="m-bar"><b>SAMPLE ESTATE</b><span><span lang="ja">事業内容　会社概要　お問い合わせ</span><span lang="en">Services　About　Contact</span></span></div>
+            <div class="m-hero"><div>
+              <small>REAL ESTATE</small>
+              <strong lang="ja">住まい探しを、<br>確かなものに。</strong>
+              <strong lang="en">Find your place,<br>with confidence.</strong>
+              <i><span lang="ja">お問い合わせ</span><span lang="en">Contact us</span></i>
+            </div></div>
+          </div>
+          <p class="cap"><span lang="ja">※会社名・URLは非公開です。写真はイメージ（Pexels）。</span><span lang="en">Client name and URL withheld. Photo: Pexels (illustrative).</span></p>
+        </div>
+      </article>
+
+      <!-- Work 3: SWS (own brand) -->
+      <article class="work rv">
+        <div>
+          <div class="num">03</div>
+          <h3><span lang="ja">美容サロン向け <wbr>1ページサイト制作サービス</span><span lang="en">One-page websites for beauty salons</span></h3>
+          <div>
+            <span class="tag">Salon Web Studio</span>
+            <span class="tag"><span lang="ja">自社サービス</span><span lang="en">Own service</span></span>
+            <span class="tag"><span lang="ja">59,800円〜</span><span lang="en">from ¥59,800</span></span>
+          </div>
+          <p>
+            <span lang="ja">美容サロン向けWeb制作サービスの自社LP。黒×クリーム×紫のグラデーションで世界観を設計し、サービス内容・料金・制作例を1ページに集めました。ネイル・まつげ・エステ・美容室の見本サイト4業態も制作済みです。</span>
+            <span lang="en">The landing page for my own salon web service: a black, cream and purple look, with services, pricing and samples on one page. Sample sites for four salon types (nail, lash, esthetic, hair) are built.</span>
+          </p>
+          <ul>
+            <li><span lang="ja">スマホ対応・予約導線（LINE / Instagram / 予約サイト）</span><span lang="en">Mobile-first, booking links (LINE / Instagram / booking sites)</span></li>
+            <li><span lang="ja">OGP・動きを減らす設定への対応・写真の重複なし</span><span lang="en">OGP, reduced-motion support, no repeated photos</span></li>
+          </ul>
+          <p data-work-link="sws" hidden><a class="wlink" target="_blank" rel="noopener"><span lang="ja">公開中のLPを見る →</span><span lang="en">View the live page →</span></a></p>
+        </div>
+        <div class="vis">
+          <div class="m-sws" role="img" aria-label="Salon service landing page: dark purple panel and salon interior photo">
+            <div class="txt"><small>SALON WEB STUDIO</small><strong>Your salon,<br>on one page.</strong><span lang="ja">59,800円〜（税込）</span><span lang="en">from ¥59,800</span></div>
+            <div class="ph"></div>
+          </div>
+          <p class="cap"><span lang="ja">※写真はイメージ（Pexels）。</span><span lang="en">Photo: Pexels (illustrative).</span></p>
+        </div>
+      </article>
+
+      <!-- smaller automation work -->
+      <div class="minis rv">
+        <div class="box">
+          <h3><span lang="ja">メール→スプレッドシート→LINE 通知の自動化</span><span lang="en">Email → Google Sheets → LINE alert pipeline</span></h3>
+          <p><span lang="ja">4つの受注サイトから届くメールを Google Apps Script で毎回読み取り、案件台帳のスプレッドシートへ自動で記録し、LINE に通知。稼働確認時のエラー率0%。</span><span lang="en">Google Apps Script reads notification emails from four freelance platforms, logs each one to a Google Sheets ledger and pushes a LINE alert. 0% errors at the go-live check.</span></p>
+        </div>
+        <div class="box">
+          <h3><span lang="ja">競合の価格・在庫の定期収集とAI要約レポート</span><span lang="en">Competitor price &amp; stock monitor with AI summary</span></h3>
+          <p><span lang="ja">公開サイトの価格・在庫を Python で定期的に集め、表に記録し、値下げや在庫切れを通知。週ごとの変化をAIが要約したレポートを自動で作成（見本データで作った見本）。</span><span lang="en">Python collector logs public prices and stock to a sheet, alerts on drops or stock-outs, and generates a weekly AI-written summary (demo built on sample data).</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Pricing -->
+  <section class="sec" id="pricing">
+    <div class="wrap">
+      <div class="sh"><p>PRICING</p><h2><span lang="ja">料金プラン</span><span lang="en">Plans &amp; pricing</span></h2></div>
+      <div class="tiers">
+        <div class="tier rv">
+          <div class="lv"><span>STARTER</span></div>
+          <h3><span lang="ja">はじめてのご依頼に</span><span lang="en">A first project</span></h3>
+          <div class="item">
+            <b><span lang="ja">1ページのLP</span><span lang="en">One-page landing page</span></b>
+            <div class="price">59,800<small><span lang="ja">円（税込）</span><span lang="en"> JPY, tax incl.</span></small></div>
+            <p><span lang="ja">支給の原稿・写真で、スマホ向けのオリジナルデザイン。予約導線・公開作業・修正2回まで込み。</span><span lang="en">Original mobile-first design from your copy and photos. Booking links, launch and two rounds of revisions included.</span></p>
+          </div>
+        </div>
+        <div class="tier main rv">
+          <div class="lv"><span>STANDARD</span><em><span lang="ja">主力プラン</span><span lang="en">Most chosen</span></em></div>
+          <h3><span lang="ja">会社・お店のホームページ</span><span lang="en">Business website</span></h3>
+          <div class="item">
+            <b><span lang="ja">5ページのサイト</span><span lang="en">Five-page website</span></b>
+            <div class="price">138,000<small><span lang="ja">円（税込）</span><span lang="en"> JPY, tax incl.</span></small></div>
+            <p><span lang="ja">問い合わせフォーム・基本のSEO設定・更新手順書まで込み。公開後に自分で更新できる状態でお渡しします。</span><span lang="en">Contact form, basic SEO and an update guide included, so you can keep it current yourself.</span></p>
+          </div>
+        </div>
+        <div class="tier rv">
+          <div class="lv"><span>PREMIUM</span></div>
+          <h3><span lang="ja">業務アプリ・新サービス</span><span lang="en">Apps &amp; new products</span></h3>
+          <div class="item">
+            <b><span lang="ja">管理画面・小規模MVP</span><span lang="en">Admin panel or small MVP</span></b>
+            <div class="price">178,000<small><span lang="ja">円〜（税込）</span><span lang="en"> JPY and up</span></small></div>
+            <p><span lang="ja">ログイン・データ保存・一覧画面・日英対応などは、項目ごとに分けた明細でお見積りします。</span><span lang="en">Login, data storage, list views and JP/EN support are each itemised in the quote, so you can start with just what you need.</span></p>
+          </div>
+        </div>
+      </div>
+      <div class="tier auto rv">
+        <div>
+          <div class="lv"><span>AUTOMATION</span><em><span lang="ja">単体メニュー</span><span lang="en">Standalone</span></em></div>
+          <h3><span lang="ja">業務自動化（1業務）</span><span lang="en">One automated workflow</span></h3>
+          <p><span lang="ja">ご自身の環境での定期実行・通知・動作確認・手順書まで込み。毎日そのまま回り続ける1業務パックです。</span><span lang="en">Scheduled runs in your environment, alerts, testing and a how-to guide — built to keep running every day.</span></p>
+        </div>
+        <div class="price">49,800<small><span lang="ja">円〜（税込）</span><span lang="en"> JPY+ (tax incl.)</span></small></div>
+      </div>
+      <p class="note"><span lang="ja">※内容を伺ってから、作業範囲と金額をはっきりさせたお見積りをお出しします。既存サイトの改善・日英化もご相談ください。</span><span lang="en">You get a fixed-scope quote after a short chat. Improvements to existing sites and Japanese localisation are welcome too.</span></p>
+      <p class="note"><span lang="ja">※各サービス経由のご依頼は、そのサービスの決済・規約に沿って進めます。</span><span lang="en">On Upwork: fixed $500–800 for one automation, $900–1,500 for an MVP first phase, or $35–40/hour.</span></p>
+    </div>
+  </section>
+
+  <!-- 4. Process & about -->
+  <section class="sec" id="process">
+    <div class="wrap">
+      <div class="sh"><p>PROCESS</p><h2><span lang="ja">進め方と体制</span><span lang="en">How we work</span></h2></div>
+      <ol class="steps">
+        <li class="rv"><div class="n">STEP 1</div><b><span lang="ja">ヒアリング（無料）</span><span lang="en">Short chat (free)</span></b><span><span lang="ja">目的・現状・ご予算を伺います。メッセージだけでも大丈夫です。</span><span lang="en">Goals, current setup and budget. Messages only is fine.</span></span></li>
+        <li class="key rv"><div class="n">STEP 2</div><b><span lang="ja">動くプレビュー</span><span lang="en">Working preview</span></b><span><span lang="ja">契約前・初期段階で、実際に触れるプレビューをお送りします。完成イメージのズレを、作り込む前に防げます。</span><span lang="en">Before signing or right at the start, you get a preview you can click through, so mismatches surface early.</span></span></li>
+        <li class="rv"><div class="n">STEP 3</div><b><span lang="ja">本制作・修正</span><span lang="en">Build &amp; revise</span></b><span><span lang="ja">決まった内容で仕上げます。進み具合はこまめに共有します。</span><span lang="en">The full build, with regular progress updates.</span></span></li>
+        <li class="rv"><div class="n">STEP 4</div><b><span lang="ja">納品・公開</span><span lang="en">Launch &amp; handover</span></b><span><span lang="ja">公開作業と手順書のお渡しまで。公開後の不具合にも対応します。</span><span lang="en">Deployment and a written guide. Post-launch bugs are fixed.</span></span></li>
+      </ol>
+      <div class="two">
+        <div class="box rv">
+          <h3><span lang="ja">主な技術</span><span lang="en">Tech stack</span></h3>
+          <div class="chips"><span>HTML / CSS / JavaScript</span><span>Node.js</span><span>Python</span><span>Google Apps Script</span><span>LINE / Slack API</span><span>Cloudflare</span><span>Vercel</span><span>GA4</span><span lang="ja">生成AI API</span><span lang="en">LLM APIs</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Contact -->
+  <section class="sec" id="contact">
+    <div class="wrap">
+      <div class="contact rv">
+        <h2><span lang="ja">まずは気軽に<wbr>ご相談ください</span><span lang="en">Let's talk about your project</span></h2>
+        <p><span lang="ja">各サービスのメッセージからご連絡いただけます。「まだ要件が固まっていない」段階でも大丈夫です。ご連絡には原則24時間以内にお返事します。</span><span lang="en">Message me on any of the platforms below. A rough idea is enough to start. I reply within 24 hours.</span></p>
+        <div class="ch" id="channels"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>© <span id="yr"></span> Web &amp; Automation Portfolio</footer>
+</div>
+
+<script>
+/* ===== ここだけ書き換える / Edit only this block ===== */
+const CONFIG = {
+  links: {                   // 空欄のボタンは「準備中」で押せなくなる
+    CrowdWorks: "",          // [CROWDWORKS_URL]
+    Lancers: "",             // [LANCERS_URL]
+    "ココナラ / Coconala": "", // [COCONALA_URL]
+    Upwork: ""               // [UPWORK_URL]
+  },
+  workLinks: {
+    work2: "",               // 不動産HP：匿名・URL非公開で確定（空欄のまま）
+    sws: "https://tomuyankun0308-create.github.io/sws-lp-prisma-real/"
+  }
+};
+/* ===================================================== */
+(function(){
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  var box = document.getElementById('channels');
+  Object.keys(CONFIG.links).forEach(function(k){
+    var a = document.createElement('a'); var url = CONFIG.links[k];
+    a.textContent = k;
+    if (url) { a.href = url; a.target = '_blank'; a.rel = 'noopener'; }
+    else { a.setAttribute('aria-disabled','true'); a.title = 'coming soon'; }
+    box.appendChild(a);
+  });
+  document.querySelectorAll('[data-work-link]').forEach(function(p){
+    var url = (CONFIG.workLinks || {})[p.dataset.workLink];
+    if (url) { p.querySelector('a').href = url; p.hidden = false; }
+  });
+
+  var titleJa = document.title;
+  function setLang(l){
+    document.documentElement.lang = l;
+    document.title = l === 'en' ? 'Portfolio | Web & Automation' : titleJa;
+    document.querySelectorAll('[data-set-lang]').forEach(function(b){ b.setAttribute('aria-pressed', String(b.dataset.setLang === l)); });
+    try { localStorage.setItem('pf-lang', l); } catch(e) {}
+  }
+  document.querySelectorAll('[data-set-lang]').forEach(function(b){
+    b.addEventListener('click', function(){ setLang(b.dataset.setLang); });
+  });
+  // priority: ?lang= (for Upwork links) > saved choice > browser language
+  var q = new URLSearchParams(location.search).get('lang'), saved = null;
+  try { saved = localStorage.getItem('pf-lang'); } catch(e) {}
+  var nav = (navigator.language || 'ja').toLowerCase().indexOf('ja') === 0 ? 'ja' : 'en';
+  setLang(q === 'en' || q === 'ja' ? q : (saved || nav));
+
+  // fade-in on scroll, skipped when the visitor prefers reduced motion
+  var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (!calm && 'IntersectionObserver' in window) {
+    document.documentElement.classList.add('rv-on');
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { rootMargin: '0px 0px -8% 0px' });
+    document.querySelectorAll('.rv').forEach(function(el){ io.observe(el); });
+  }
+})();
+</script>
+</body>
+</html>
